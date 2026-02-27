@@ -1,2 +1,2 @@
 # -AI-study
-大东AI  study的共享材料
+大东AI  study的共享材料！
